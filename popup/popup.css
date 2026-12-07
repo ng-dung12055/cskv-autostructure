@@ -1,0 +1,6 @@
+body { font: 13px "Segoe UI", Arial, sans-serif; width: 300px; margin: 0; padding: 12px; color: #1f2329; }
+h1 { font-size: 14px; color: #1565c0; margin: 0 0 10px; }
+button { width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #b8c2d0; background: #fff; cursor: pointer; font-size: 13px; text-align: left; }
+button:hover { border-color: #1565c0; color: #1565c0; }
+button.primary { background: #1565c0; color: #fff; border-color: #1565c0; }
+.muted { color: #6b7280; font-size: 12px; margin: 4px 0 12px; }

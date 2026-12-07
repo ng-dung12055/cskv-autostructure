@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "CSKV – Tự động cấu trúc dữ liệu cư trú",
+  "short_name": "CSKV AutoStructure",
+  "version": "1.2.0",
+  "description": "Tự động thao tác \"Cấu trúc dữ liệu nơi thường trú\" theo danh sách Số HSCT trên hệ thống CSKV – CTDL. Chạy hoàn toàn trên máy, không gửi dữ liệu ra ngoài.",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://vneid3a.dancuquocgia.gov.vn/*"
+      ],
+      "js": [
+        "lib/xlsx.full.min.js",
+        "content/selectors.js",
+        "content/util.js",
+        "content/store.js",
+        "content/parser.js",
+        "content/dom.js",
+        "content/engine.js",
+        "content/panel.js",
+        "content/main.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_title": "CSKV – Tự động cấu trúc dữ liệu",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

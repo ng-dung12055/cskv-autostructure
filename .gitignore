@@ -1,0 +1,8 @@
+# Không đưa dữ liệu công dân / danh sách thật lên repo
+*.xlsx
+*.xls
+!mau-danh-sach.*
+nhat-ky-cau-truc_*
+*.html.bak
+Thumbs.db
+.DS_Store
